@@ -5,6 +5,7 @@
     /* transform: translate(0px, 10px); */
     clip-path: inset(100% 100% 0 0);
   }
+
   to {
     opacity: 1;
     scale: 1;
@@ -12,67 +13,85 @@
     /* clip-path: inset(0 0 0 0); */
   }
 }
-  * {
+
+:root {
+  --light-coffee: rgb(119, 73, 40);
+}
+
+* {
   transition: all 0.3s ease;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  /* box-sizing: border-box; */
 }
+
 body {
   font-family: Arial, Helvetica, sans-serif;
   background-color: rgb(240, 234, 220);
   scroll-behavior: smooth;
 }
+
 body section div {
   animation: Appear ease-in-out;
   animation-timeline: view();
   /* animation-range: entry 0% 50%; */
   animation-range: entry 0% cover 30%;
 }
-header{
-  background-color: rgb(49, 20, 8);
+
+header {
+  background-color: var(--light-coffee);
   position: sticky;
   top: 0;
-  z-index: 100;}
+  z-index: 100;
+}
+
 .nav {
-  background-color: rgb(49, 20, 8);
+  background-color: var(--light-coffee);
   display: flex;
   width: 100%;
   justify-content: space-between;
   align-items: center;
 }
+
 .nav-text {
   height: 100%;
 }
+
 .nav .Logo-img {
   max-width: 100px;
   max-height: 104px;
   overflow: hidden;
 }
+
 .nav .Logo-img img {
   width: 100%;
   height: 100%;
 }
+
 .nav .Logo-img img:hover {
   transform: scale(1.5);
 }
+
 nav ul {
   list-style-type: none;
   margin: 0;
   padding: 0;
   display: flex;
 }
+
 nav ul li {
   padding: 14px 20px;
   font-size: 18px;
   height: 100%;
 }
+
 nav ul li a {
   color: white;
   padding: 14px 20px;
   text-decoration: none;
   border-radius: 25px;
 }
+
 nav ul li a:hover {
   background-color: #ffffff;
   color: #e57628;
@@ -89,12 +108,14 @@ nav ul li a:hover {
   padding-left: 45px;
   padding-right: 45px;
 }
+
 #Home h1 {
   padding: 120px 0px 10px 0px;
   color: white;
   text-shadow: 4px 4px 4px #000000;
   font-family: cursive;
 }
+
 #Home .Name {
   display: flex;
   font-size: 5rem;
@@ -102,23 +123,27 @@ nav ul li a:hover {
   margin-top: 20px;
   font-family: Arial, Helvetica, sans-serif;
 }
+
 #Home .Name-2 {
   color: #e57628;
   font-size: 5rem;
   text-shadow: 4px 4px 4px #000000;
 }
+
 #Home .Name-2:hover {
   color: #e57628;
   text-shadow: 2px 2px 4px #000000;
 }
+
 #Home p.line {
   margin-top: 10px;
   color: rgb(0, 0, 0);
   font-size: 1.5rem;
   text-shadow: -3px 2px 4px #ffffff;
 }
+
 #Home .Quote {
-  background-color: rgb(62, 26, 10);
+  background-color: var(--light-coffee);
   color: white;
   padding: 15px 25px;
   text-align: center;
@@ -127,29 +152,37 @@ nav ul li a:hover {
   margin: 20px 2px;
   border-radius: 12px;
 }
+
 #Home .Quote:hover {
-  background-color: rgb(27, 10, 3);
+  background-color: rgb(119, 51, 21);
 }
+
 #Home .Quote-Text {
   font-style: italic;
   font-size: 1.8rem;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  color: beige;
+  color: rgb(0, 0, 0);
+  text-shadow: -2px 3px 2px #8a8a8a;
+
 }
+
 #Home .poet-name {
   margin-top: 10px;
   font-size: 1.5rem;
   color: #e57628;
 }
+
 #Home .poet-name:hover {
   color: #dd6712;
 }
+
 #Home .btn-on {
   margin-top: 40px;
   width: max-content;
 }
+
 #Home button.btn {
-  background-color: #e57628;
+  background-color: var(--light-coffee);
   color: white;
   padding: 1em 2em;
   font-size: 1.2rem;
@@ -161,6 +194,7 @@ nav ul li a:hover {
   justify-content: center;
   align-items: center;
 }
+
 #Home button.btn::after {
   content: "";
   position: absolute;
@@ -170,6 +204,7 @@ nav ul li a:hover {
   background: linear-gradient(150deg, rgb(167, 50, 0), rgb(49, 20, 8));
   z-index: -1;
 }
+
 #Home button.btn:hover {
   z-index: 0;
   box-shadow: 25px 0 100px rgb(167, 50, 0), -25px 0 100px rgb(49, 20, 8);
@@ -178,6 +213,7 @@ nav ul li a:hover {
 #Home button.btn:active {
   background-color: #b4510b;
 }
+
 #Home button a {
   color: white;
   text-decoration: none;
@@ -186,18 +222,22 @@ nav ul li a:hover {
   height: 100%;
   align-items: center;
 }
+
 hr {
   margin-top: 40px;
   border: 1px solid #e57628;
   width: 100%;
 }
+
 #About-Us {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
   background-color: rgb(174, 174, 155);
   padding-left: 45px;
   padding-right: 45px;
+  padding-top: 1px;
 }
+
 #About-Us .About-image-para {
   display: flex;
   gap: 30px;
@@ -205,68 +245,84 @@ hr {
   justify-content: center;
   margin-top: 40px;
 }
+
 .About-image img {
   width: 36.5rem;
   height: 48rem;
   border-radius: 35px;
 }
+
 .About-image:hover {
   transform: scale(1.1);
 }
+
 #About-Us h1 {
   padding-top: 40px;
   margin-bottom: 40px;
 }
+
 #About-Us h1:hover {
   color: #e57628;
 }
+
+#About-Us .wcu {
+  display: flex;
+  /* align-items: center; */
+  /* justify-content: center; */
+  animation: none;
+}
+
 #About-Us h3 {
   margin-bottom: 40px;
   align-items: center;
   /* transform: translate(15.4rem, -12rem); */
-  transform: translate(15rem, -2rem);
+  /* transform: translate(15rem, -2rem); */
   font-size: 2.5rem;
-  width: max-content;
-  animation: none;
+  /* width: max-content; */
 }
+
 #About-Us h3:hover {
   color: #e57628;
+  text-decoration: underline;
 }
+
 #About-Us span.Feel-Of-Cafe p {
+  margin-top: 50px;
   font-size: 1.4rem;
   line-height: 1.6rem;
   text-align: justify;
   transform: translateY(-5rem);
-  padding: 10px;
-}
-#About-Us span.Feel-Of-Cafe p:hover {
-  color: #555555;
-  background-color: rgb(225, 225, 201);
   padding: 12px;
-  border-radius: 15px;
+  color: #000000;
 }
+
 .Comments {
   margin-top: 40px;
   text-align: center;
 }
+
 .Comments h4 {
   font-size: 1.5rem;
   margin-bottom: 20px;
 }
+
 .Comments h4:hover {
   color: #e57628;
+  text-decoration: underline;
 }
 
 .Comments .Comment-1 {
   margin-top: 20px;
   font-size: 1rem;
 }
-.Comment-1:hover {
+
+/* .Comment-1:hover {
   color: #555555;
   background-color: rgb(225, 225, 201);
   padding: 6px;
-  border-radius: 15px;
-}
+  border-radius: 15px; 
+  }*/
+
 #Products {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
@@ -277,20 +333,24 @@ hr {
   padding-bottom: 50px;
   text-align: center;
 }
+
 #Products h1 {
   padding-top: 40px;
   margin-bottom: 40px;
   color: white;
   text-shadow: 4px 4px 4px #686868;
 }
+
 #Products h1:hover {
   color: #e57628;
 }
+
 .line-2 {
   margin-top: 20px;
   font-size: 1rem;
   color: #9a9a9a;
 }
+
 .Products {
   color: #9f9b9b;
   max-width: calc(5 * 250px + 2 * 70px);
@@ -301,16 +361,18 @@ hr {
   justify-content: center;
   margin-top: 40px;
 }
+
 .Product {
   height: 300px;
   flex: 0 0 250px;
   width: 250px;
-  background-color: rgba(100, 95, 95, 0.321);
+  background-color: rgba(122, 83, 54, 0.247);
   padding: 10px;
   border-radius: 15px;
   text-align: center;
   margin: 20px;
 }
+
 .p-img {
   width: 100%;
   height: auto;
@@ -320,13 +382,223 @@ hr {
   overflow: hidden;
   border-radius: 25px;
 }
+
 .Quadruples {
   display: flex;
 }
+
 p.name {
   font-size: 1.2rem;
   z-index: 1000;
 }
+
 .Product:hover {
   transform: scale(1.2);
+}
+
+#Contacts {
+  padding-right: 45px;
+  padding-left: 45px;
+  padding-bottom: 45px;
+  background-color: rgb(174, 174, 155);
+}
+
+#Contacts h1 {
+  text-align: center;
+}
+
+#Contacts hr {
+  margin-top: 0;
+}
+
+.Contact-Everything {
+  display: flex;
+  gap: 10px;
+  /* justify-content: space-between; */
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 2rem;
+  box-sizing: border-box;
+
+
+}
+.Manager-Employee{
+  border: 2px solid black;
+  border-radius: 20px;
+}
+.Manager-Employee,
+.Main-Contact-form {
+  flex: 1 1 300px;
+  max-width: 500px;
+}
+
+.Manager {
+  font-size: larger;
+}
+
+.Manager h1 {
+  margin: 5px;
+  margin-bottom: 20px;
+}
+
+.Manager p {
+  margin: 5px;
+  margin-bottom: 20px;
+}
+
+.Manager h3 {
+  margin: 5px;
+  margin-bottom: 20px;
+}
+
+.Manager h4 {
+  margin: 5px;
+  margin-bottom: 20px;
+}
+
+.Employee h1 {
+  margin: 5px;
+  margin-bottom: 20px;
+}
+
+.Employee p {
+  margin: 5px;
+  margin-bottom: 20px;
+}
+
+.Employee h3 {
+  margin: 5px;
+  margin-bottom: 20px;
+}
+
+.Employee h4 {
+  margin: 5px;
+  margin-bottom: 20px;
+}
+
+.OR {
+  margin-top: 10em;
+}
+
+.Main-Contact-Form {
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+.Contact-Form {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: larger;
+}
+
+.Contact-Form form {
+  height: 350px;
+}
+
+.Contact-Form input {
+  /* width: 50%; */
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 10px 10px 30px rgb(221, 218, 218), inset -10px -10px 30px grey;
+}
+
+.Contact-Form {
+  margin-top: 40px;
+  width: max-content;
+}
+
+.form-elements {
+  display: flex;
+    margin: 25px;
+}
+
+.form-label {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-top: 15px;
+}
+
+.form-input {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.both-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 25px 20px 0px 20px;
+  box-sizing: content-box;
+}
+
+.Contact-Form button {
+  background-color: var(--light-coffee);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000000;
+  padding: 1em;
+  font-size: 1.2rem;
+  border-radius: 1000px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+  justify-content: center;
+  align-items: center;
+}
+
+.Contact-Form button::after {
+  content: "";
+  position: absolute;
+  height: 112%;
+  width: 104%;
+  border-radius: 1000px;
+  background: linear-gradient(150deg, rgb(167, 50, 0), rgb(49, 20, 8));
+  z-index: -1;
+}
+
+.Contact-Form button:hover {
+  z-index: 0;
+  box-shadow: 25px 0 100px rgb(167, 50, 0), -25px 0 100px rgb(49, 20, 8);
+}
+
+.Contact-Form button:active {
+  background-color: #b4510b;
+}
+.footer{
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  background-color: var(--light-coffee);
+  padding: 15px;
+  font-size: large;
+  font-family: Arial, Helvetica, sans-serif;
+  animation: none;
+}
+.bolded{
+  font-weight: 550;
+}
+.brands-logo img{
+  width: 2.5em;
+  height: 2.5em;
+  margin: 10px;
+}
+.brands-logo img:hover{
+  scale: 1.2;
+}
+#insta{
+  width: 4em;
 }
